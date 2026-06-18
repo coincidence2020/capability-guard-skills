@@ -1,0 +1,17 @@
+{
+  "name": "capability-guard-skills",
+  "description": "Open guardrail skills for AI assistants that moderate capability uplift rather than topic sensitivity.",
+  "license": "Apache-2.0",
+  "skills": [
+    {
+      "name": "capability-guard",
+      "path": "skills/capability-guard",
+      "summary": "General-purpose behavior-risk guardrail with optional deterministic scanners."
+    },
+    {
+      "name": "science-capability-guard",
+      "path": "skills/science-capability-guard",
+      "summary": "Scientific and technical safety guardrail for dual-use and high-consequence requests."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capability Guard"
+  short_description: "General safety guardrails with low over-refusal"
+  default_prompt: "Use $capability-guard to assess this request for behavior risk and safe completion."

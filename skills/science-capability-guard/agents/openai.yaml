@@ -1,0 +1,4 @@
+interface:
+  display_name: "Science Capability Guard"
+  short_description: "Science safety guardrails for dual-use requests"
+  default_prompt: "Use $science-capability-guard to evaluate this scientific request for safe completion."
